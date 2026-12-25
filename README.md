@@ -5,6 +5,20 @@ Tested on the DIZO Watch 2 only.
 
 A small replacement for the OnWear app (HTSmart wristband2 stack), in plain Android framework Java with no third-party libraries.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/home.png" alt="Home" width="30%">
+  <img src="docs/screenshots/watch.png" alt="Watch settings" width="30%">
+  <img src="docs/screenshots/editor.png" alt="Face editor" width="30%">
+</p>
+
+<p>
+  <img src="docs/screenshots/faces-modern.png" alt="Modern faces" width="30%">
+  <img src="docs/screenshots/faces-retro-tech.png" alt="Retro tech faces" width="30%">
+  <img src="docs/screenshots/faces-pixel-worlds.png" alt="Pixel worlds faces" width="30%">
+</p>
+
 ## What it does
 
 - **Home**: steps, heart rate, sleep, blood oxygen; day, week and month history
