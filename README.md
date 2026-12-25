@@ -46,6 +46,15 @@ over the other and keeps the data.
 
 Not affiliated with DIZO, realme or OnWear.
 
+## Custom firmware (experimental)
+
+The app doesn't need it. If you want to go further, [the custom firmware guide](docs/custom-firmware.md) explains how the watch could be opened,
+backed up and flashed. **It is a plan that has not been tested on a real watch yet**, and it can break yours.
+
+[![Video: flashing the watch, step by step](docs/firmware/poster.jpg)](docs/custom-firmware.md)
+
+[Watch the video](docs/firmware/watch-flashing.mp4) (1:47)
+
 ## Watch faces
 
 The ready-made faces are original designs. The background of "After Dark" is adapted from
