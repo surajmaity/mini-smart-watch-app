@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-feature
+        android:name="android.hardware.bluetooth_le"
+        android:required="true" />
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <!-- Android 12+: BLE without location permission. -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+    <!-- Weather and Strava, both only after the user set them up. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Remote shutter, asked when the camera screen opens. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- Find my phone. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- Only used while "Stay connected" is on. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="false"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Night">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.ScanActivity" />
+        <activity android:name=".ui.MetricActivity" />
+        <activity android:name=".ui.WorkoutActivity" />
+        <activity android:name=".ui.AlarmsActivity" />
+        <activity android:name=".ui.PeriodActivity" />
+        <activity android:name=".ui.ContactsActivity" />
+        <activity android:name=".ui.WeatherActivity" />
+        <activity android:name=".ui.NavTestActivity" />
+        <activity android:name=".ui.FacesActivity" />
+        <activity android:name=".ui.FaceActivity" />
+        <activity android:name=".ui.EditorActivity" />
+        <activity
+            android:name=".ui.CameraActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.StravaActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <!-- Strava returns here after sign-in. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:host="localhost"
+                    android:scheme="onwearmini" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".service.ConnectionService"
+            android:exported="false"
+            android:foregroundServiceType="connectedDevice" />
+
+        <receiver
+            android:name=".service.BootReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

@@ -1,0 +1,133 @@
+{
+ "groups": [
+  {
+   "name": "Artwork",
+   "faces": [
+    {
+     "id": "after_dark",
+     "name": "After Dark"
+    }
+   ]
+  },
+  {
+   "name": "Heroes",
+   "faces": [
+    {
+     "id": "arc_reactor",
+     "name": "Arc Reactor"
+    },
+    {
+     "id": "mystic",
+     "name": "Mystic"
+    }
+   ]
+  },
+  {
+   "name": "Modern",
+   "faces": [
+    {
+     "id": "grid",
+     "name": "Grid"
+    },
+    {
+     "id": "bento",
+     "name": "Bento"
+    },
+    {
+     "id": "flap",
+     "name": "Flap"
+    },
+    {
+     "id": "bars",
+     "name": "Bars"
+    },
+    {
+     "id": "capsules",
+     "name": "Capsules"
+    },
+    {
+     "id": "weather",
+     "name": "Weather"
+    },
+    {
+     "id": "blueprint",
+     "name": "Blueprint"
+    }
+   ]
+  },
+  {
+   "name": "Retro tech",
+   "faces": [
+    {
+     "id": "terminal",
+     "name": "Terminal"
+    },
+    {
+     "id": "led",
+     "name": "LED"
+    },
+    {
+     "id": "segment",
+     "name": "Segment"
+    },
+    {
+     "id": "scope",
+     "name": "Scope"
+    },
+    {
+     "id": "receipt",
+     "name": "Receipt"
+    },
+    {
+     "id": "nixie",
+     "name": "Nixie"
+    },
+    {
+     "id": "cassette",
+     "name": "Cassette"
+    },
+    {
+     "id": "pocket",
+     "name": "Pocket"
+    }
+   ]
+  },
+  {
+   "name": "Pixel worlds",
+   "faces": [
+    {
+     "id": "pixel_dash",
+     "name": "Pixel Dash"
+    },
+    {
+     "id": "pixel_pet",
+     "name": "Pixel Pet"
+    },
+    {
+     "id": "rpg",
+     "name": "RPG"
+    },
+    {
+     "id": "overworld",
+     "name": "Overworld"
+    },
+    {
+     "id": "survival",
+     "name": "Survival"
+    },
+    {
+     "id": "ore_wall",
+     "name": "Ore Wall"
+    },
+    {
+     "id": "inventory",
+     "name": "Inventory"
+    },
+    {
+     "id": "night_camp",
+     "name": "Night Camp"
+    }
+   ]
+  }
+ ]
+}

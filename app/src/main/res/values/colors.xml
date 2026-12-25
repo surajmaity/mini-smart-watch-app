@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="tile">#191716</color>
+    <color name="tile_low">#110F0F</color>
+    <color name="pressed">#33FFFFFF</color>
+    <color name="line">#262221</color>
+    <color name="outline">#6E6764</color>
+    <color name="text">#FFFFFF</color>
+    <color name="muted">#A8A29F</color>
+    <color name="coral">#F0997B</color>
+    <color name="coral_light">#FFC2A6</color>
+    <color name="coral_deep">#E8704F</color>
+    <color name="coral_mid">#A9654E</color>
+    <color name="distance">#FFC46B</color>
+    <color name="distance_deep">#F0A23C</color>
+    <color name="distance_light">#FFDFA3</color>
+    <color name="energy">#F2637E</color>
+    <color name="energy_deep">#D8416A</color>
+    <color name="energy_light">#FF9FB0</color>
+    <color name="coral_tint">#2B1B16</color>
+</resources>
